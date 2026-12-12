@@ -1,0 +1,131 @@
+{
+  "canvasWidth": 2048,
+  "canvasHeight": 2048,
+  "smartObjectWidth": 988,
+  "smartObjectHeight": 1234,
+  "nonAffineTransform": [
+    673.6714774879872,
+    200.9154629269692,
+    1775.2694500493947,
+    184.6656455312518,
+    1752.51970569539,
+    1718.9213538385593,
+    647.6717696548394,
+    1631.1723399016844
+  ],
+  "refPhotoCorners2x3": {
+    "tl": [
+      760,
+      200
+    ],
+    "tr": [
+      1676,
+      186
+    ],
+    "br": [
+      1653,
+      1709
+    ],
+    "bl": [
+      735,
+      1637
+    ]
+  },
+  "edgeOffsetTop": [
+    21,
+    -12
+  ],
+  "edgeOffsetBottom": [
+    22,
+    -1
+  ],
+  "tableShadowOpacity": 0.7490196078431373,
+  "branding": {
+    "logo": {
+      "file": "branding-logo.png",
+      "left": 113,
+      "top": 1762,
+      "width": 255,
+      "height": 226
+    },
+    "whatsapp": {
+      "file": "branding-whatsapp.png",
+      "left": 1144,
+      "top": 1931,
+      "width": 68,
+      "height": 68
+    },
+    "phone": {
+      "file": "branding-phone.png",
+      "left": 1248,
+      "top": 1941,
+      "width": 736,
+      "height": 54
+    }
+  },
+  "sizes": {
+    "4x6": {
+      "file": "size-4x6.png",
+      "left": 195,
+      "top": 742,
+      "width": 365,
+      "height": 306
+    },
+    "6x8": {
+      "file": "size-6x8.png",
+      "left": 200,
+      "top": 742,
+      "width": 362,
+      "height": 309
+    },
+    "8x10": {
+      "file": "size-8x10.png",
+      "left": 176,
+      "top": 742,
+      "width": 407,
+      "height": 309
+    },
+    "8x12": {
+      "file": "size-8x12.png",
+      "left": 179,
+      "top": 742,
+      "width": 404,
+      "height": 309
+    },
+    "10x12": {
+      "file": "size-10x12.png",
+      "left": 152,
+      "top": 742,
+      "width": 453,
+      "height": 306
+    },
+    "10x15": {
+      "file": "size-10x15.png",
+      "left": 149,
+      "top": 742,
+      "width": 458,
+      "height": 306
+    },
+    "12x15": {
+      "file": "size-12x15.png",
+      "left": 152,
+      "top": 742,
+      "width": 451,
+      "height": 306
+    },
+    "12x18": {
+      "file": "size-12x18.png",
+      "left": 152,
+      "top": 742,
+      "width": 452,
+      "height": 309
+    },
+    "16x24": {
+      "file": "size-16x24.png",
+      "left": 126,
+      "top": 742,
+      "width": 509,
+      "height": 306
+    }
+  }
+}
